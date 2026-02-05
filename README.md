@@ -8,7 +8,9 @@ Users can input any text (including multiple lines), select their preferred bann
 
 ## Authors
 
-- clintoo
+- clinton (Clinton Otieno Odhiambo)
+- evajuma (Evance Juma)
+- iimoh (Ivy Imoh)
 
 ## Usage: How to Run
 
