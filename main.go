@@ -1,6 +1,9 @@
 package main
 
+import (
+	"asciiartweb/server"
+)
+
 func main() {
-	// This is a placeholder for the main function.
-	// The actual implementation would go here.
+	server.StartServer()
 }
